@@ -26,8 +26,8 @@ https://nyunglog.notion.site/API-59a309cb02a34331ad96a25633496ad9?pvs=4
 └── redis/ #Redis 설정 관리 
 ```
 
-## Application Architecture
-![image]()
+## 인프라 설계도
+<img width="1404" alt="인프라 설계도 수정 수정" src="https://github.com/user-attachments/assets/d5006b18-8e72-43f1-84dc-efb0436ec029" />
 
 ## 시작하기
 ### 필수 요구사항
